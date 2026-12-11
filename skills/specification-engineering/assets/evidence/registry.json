@@ -1,0 +1,110 @@
+{
+  "status": "starter references; not a complete bibliography or effectiveness assessment",
+  "records": [
+    {
+      "recommendation_id": "METH-SKILL",
+      "claim": "Use a portable skill with progressive disclosure",
+      "status": "default",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://agentskills.io/specification",
+          "type": "technical standard",
+          "limitations": "Interoperability guidance, not causal effectiveness evidence."
+        },
+        {
+          "url": "https://developers.openai.com/plugins/build/skills",
+          "type": "platform guidance",
+          "limitations": "Host-specific implementation guidance."
+        }
+      ],
+      "applicability": [
+        "skill packaging"
+      ],
+      "last_reviewed": "2026-12-11"
+    },
+    {
+      "recommendation_id": "METH-NATIVE",
+      "claim": "Preserve native machine-readable contract formats",
+      "status": "default",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://spec.openapis.org/oas/",
+          "type": "technical standard",
+          "limitations": "HTTP interface semantics only."
+        },
+        {
+          "url": "https://www.asyncapi.com/docs/reference/specification/latest",
+          "type": "technical standard",
+          "limitations": "Event interface semantics only."
+        },
+        {
+          "url": "https://json-schema.org/specification",
+          "type": "technical standard",
+          "limitations": "Structural JSON constraints, not full business semantics."
+        }
+      ],
+      "applicability": [
+        "interface/data contracts"
+      ],
+      "last_reviewed": "2026-12-11"
+    },
+    {
+      "recommendation_id": "METH-ARCH",
+      "claim": "Use selective architecture views",
+      "status": "default",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://c4model.com/",
+          "type": "practitioner methodology",
+          "limitations": "Not comparative causal evidence."
+        }
+      ],
+      "applicability": [
+        "architecture"
+      ],
+      "last_reviewed": "2026-12-11"
+    },
+    {
+      "recommendation_id": "METH-CONTEXT",
+      "claim": "Retrieve relevant context instead of indiscriminately loading long documents",
+      "status": "default",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2307.03172",
+          "type": "controlled study",
+          "limitations": "Long-context retrieval experiments are not a direct specification-agent evaluation."
+        }
+      ],
+      "applicability": [
+        "large corpora"
+      ],
+      "last_reviewed": "2026-12-11"
+    },
+    {
+      "recommendation_id": "METH-TEMPORAL",
+      "claim": "Escalate consequential distributed temporal behavior to formal modeling where feasible",
+      "status": "conditional",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://lamport.azurewebsites.net/tla/tla.html",
+          "type": "technical reference",
+          "limitations": "Model-checking semantics do not guarantee a faithful model or implementation."
+        },
+        {
+          "url": "https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods",
+          "type": "industry experience",
+          "limitations": "Experience report rather than randomized comparison."
+        }
+      ],
+      "applicability": [
+        "distributed coordination"
+      ],
+      "last_reviewed": "2026-12-11"
+    }
+  ]
+}

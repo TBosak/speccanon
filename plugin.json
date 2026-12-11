@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "speccanon",
+  "version": "0.1.0",
+  "description": "Evidence-informed authoring, analysis, transformation and validation of software specifications.",
+  "repository": "https://github.com/TBosak/speccanon",
+  "license": "Apache-2.0",
+  "keywords": [
+    "specification",
+    "requirements",
+    "agent-skills"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SpecCanon",
+        "shortDescription": "Author and maintain software specifications.",
+        "longDescription": "Select specification methodologies, preserve authority and provenance, analyze corpora and prepare focused agent handoffs.",
+        "category": "Productivity"
+      }
+    }
+  }
+}

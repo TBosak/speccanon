@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Transformation ledger",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "speceng.transform/v1"
+    },
+    "mode": {
+      "const": "preview"
+    },
+    "base_revision": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+          },
+          "source_digest": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+          },
+          "disposition": {
+            "enum": [
+              "retained",
+              "mapped",
+              "retired",
+              "unresolved"
+            ]
+          },
+          "class": {
+            "enum": [
+              "lossless-structural",
+              "derivative-regeneration",
+              "equivalent-rewrite",
+              "clarification",
+              "inferred-requirement",
+              "proposed-requirement",
+              "substantive-change",
+              "conflict-resolution",
+              "unclassified"
+            ]
+          },
+          "semantic_claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "weakens_protected": {
+            "type": "boolean"
+          },
+          "approval": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "approved",
+                  "pending",
+                  "not-required"
+                ]
+              },
+              "decision_ref": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "status"
+            ]
+          }
+        },
+        "required": [
+          "source",
+          "source_digest",
+          "disposition",
+          "class"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "mode",
+    "base_revision",
+    "mappings"
+  ],
+  "additionalProperties": true
+}

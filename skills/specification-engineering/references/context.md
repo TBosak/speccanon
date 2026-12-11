@@ -1,0 +1,5 @@
+# Context compilation
+
+A package is a derived view. Resolve explicit approved task roots plus applicable cross-cutting security, privacy, quality, compatibility and architecture constraints. Follow requires, refines, depends_on and constrains links. Include touched native contracts and independent evidence; exclude historical/retired and redundant derivatives. Inspect actual code rather than prescribing speculative file edits.
+Profiles: implementer (requirements, architecture, discretion, evidence); reviewer (diff, risk, impacted obligations); verifier (normative obligations and independent evidence, not implementation rationale); research (open questions and provenance).
+Include objective, non-goals, discretion, unresolved decisions, revision/digests, selected IDs. Never truncate mandatory closure for token budget; disclose overflow and split only when dependencies remain accessible. CLI checks explicit graph closure and freshness, not semantic recall or root selection. A stale package must be rebuilt.

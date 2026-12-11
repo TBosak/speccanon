@@ -1,0 +1,52 @@
+{
+  "schema_version": "speceng.manifest/v1",
+  "artifacts": [
+    {
+      "id": "REQ-REVOKE",
+      "kind": "requirement",
+      "authority": "normative",
+      "status": "approved",
+      "owner_key": "session.revocation.response",
+      "path": "spec.md",
+      "pointer": "REQ-REVOKE",
+      "links": [
+        {
+          "relation": "requires",
+          "target": "INV-AUTH"
+        }
+      ],
+      "supersedes": [
+        "REQ-OLD"
+      ]
+    },
+    {
+      "id": "INV-AUTH",
+      "kind": "requirement",
+      "authority": "normative",
+      "status": "approved",
+      "owner_key": "session.authorization.invariant",
+      "path": "spec.md",
+      "pointer": "INV-AUTH"
+    },
+    {
+      "id": "TEST-REVOKE",
+      "kind": "evidence",
+      "authority": "informative",
+      "status": "proposed",
+      "path": "evidence.md",
+      "links": [
+        {
+          "relation": "verifies",
+          "target": "REQ-REVOKE"
+        }
+      ]
+    },
+    {
+      "id": "REQ-OLD",
+      "kind": "requirement",
+      "authority": "historical",
+      "status": "retired",
+      "path": "old.md"
+    }
+  ]
+}

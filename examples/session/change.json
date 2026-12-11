@@ -1,0 +1,21 @@
+{
+  "schema_version": "speceng.transform/v1",
+  "mode": "preview",
+  "base_revision": "sha256:8fbd2fc1329ad58235549781dbc0d0f727fdc8079413e7015eda465b9878c4fc",
+  "mappings": [
+    {
+      "source": "REQ-REVOKE",
+      "target": "REQ-REVOKE",
+      "source_digest": "sha256:596ec08dd095127cf15cf749e7eff467003035280c1abd3c149372f58db71064",
+      "class": "lossless-structural",
+      "disposition": "retained"
+    },
+    {
+      "source": "INV-AUTH",
+      "target": "INV-AUTH",
+      "source_digest": "sha256:596ec08dd095127cf15cf749e7eff467003035280c1abd3c149372f58db71064",
+      "class": "lossless-structural",
+      "disposition": "retained"
+    }
+  ]
+}

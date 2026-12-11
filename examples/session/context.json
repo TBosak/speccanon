@@ -1,0 +1,33 @@
+{
+  "artifact_digests": {
+    ".speceng/manifest.json": "sha256:14c90821dd173d2e4bbf14d9a27895dee8bd1844c50442402ec149687c12ca9a",
+    "evidence.md": "sha256:bfbf1dc18d404819f1efe140acd81884a79b7e0eceae7dd0960b50d2b3ca97ed",
+    "old.md": "sha256:881ff6683eeb67b120bf64dac74309800d1227dea3b841b932759fbf89728502",
+    "spec.md": "sha256:596ec08dd095127cf15cf749e7eff467003035280c1abd3c149372f58db71064"
+  },
+  "evidence": [
+    {
+      "id": "TEST-REVOKE",
+      "path": "evidence.md"
+    }
+  ],
+  "limitations": [
+    "Explicit closure only; host must select applicable cross-cutting roots and semantic constraints."
+  ],
+  "profile": "implementer",
+  "requirements": [
+    {
+      "id": "INV-AUTH",
+      "path": "spec.md"
+    },
+    {
+      "id": "REQ-REVOKE",
+      "path": "spec.md"
+    }
+  ],
+  "roots": [
+    "REQ-REVOKE"
+  ],
+  "schema_version": "speceng.context/v1",
+  "source_revision": "sha256:8fbd2fc1329ad58235549781dbc0d0f727fdc8079413e7015eda465b9878c4fc"
+}

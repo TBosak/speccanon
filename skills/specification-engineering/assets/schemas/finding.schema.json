@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Finding",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "speceng.finding/v1"
+    },
+    "tier": {
+      "enum": [
+        "deterministic",
+        "heuristic",
+        "semantic",
+        "human"
+      ]
+    },
+    "type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "severity": {
+      "enum": [
+        "blocking",
+        "warning",
+        "info"
+      ]
+    },
+    "proof_status": {
+      "enum": [
+        "proven",
+        "inferred",
+        "candidate",
+        "decision-required"
+      ]
+    },
+    "message": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "object"
+          }
+        ]
+      }
+    },
+    "auto_fix_allowed": {
+      "type": "boolean"
+    },
+    "confidence": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "requires_authority": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "tier",
+    "type",
+    "severity",
+    "proof_status",
+    "message",
+    "sources",
+    "auto_fix_allowed"
+  ],
+  "additionalProperties": true
+}

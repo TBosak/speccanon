@@ -1,0 +1,8 @@
+id: QA-EXAMPLE
+status: proposed
+quality: performance
+stimulus: "[defined workload]"
+environment: "[defined environment]"
+response: "[observable response]"
+measure: "[measurable threshold]"
+verification: []

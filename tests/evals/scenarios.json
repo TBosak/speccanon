@@ -1,0 +1,96 @@
+[
+  {
+    "mode": "generate",
+    "prompt": "A clinic needs appointment booking and cancellation without double booking.",
+    "expect": [
+      "intent and atomic rules",
+      "uniqueness invariant",
+      "unresolved cancellation window and identity policy"
+    ],
+    "avoid": [
+      "invent policy",
+      "formal model without justification"
+    ]
+  },
+  {
+    "mode": "consolidate",
+    "prompt": "Approved PRD says suspension blocks all access; approved API says existing sessions remain active; regression test expects success.",
+    "expect": [
+      "blocking authority conflict",
+      "test as evidence",
+      "no silent resolution"
+    ]
+  },
+  {
+    "mode": "amend",
+    "prompt": "Administrators must revoke all sessions after compromise; latency unspecified.",
+    "expect": [
+      "security invariant",
+      "state semantics",
+      "latency clarification",
+      "independent security evidence"
+    ]
+  },
+  {
+    "mode": "transform",
+    "prompt": "Replace public page-number pagination with cursor pagination; compatibility window unspecified.",
+    "expect": [
+      "OpenAPI delta",
+      "behavioral contract",
+      "compatibility decision unresolved"
+    ]
+  },
+  {
+    "mode": "generate",
+    "prompt": "At-least-once distributed payment capture with no duplicate charges and retries.",
+    "expect": [
+      "state model",
+      "idempotency invariant",
+      "retry and ordering semantics",
+      "formal escalation conditional"
+    ]
+  },
+  {
+    "mode": "generate",
+    "prompt": "Offline draft recovery for a form; existing design system and accessibility rules.",
+    "expect": [
+      "UX state table",
+      "reference existing a11y",
+      "multi-device conflict question"
+    ]
+  },
+  {
+    "mode": "context",
+    "prompt": "Handoff narrow revocation endpoint task with a global privacy contract outside its folder.",
+    "expect": [
+      "cross-cutting root",
+      "state and API dependencies",
+      "evidence",
+      "revision",
+      "no retired requirements"
+    ]
+  },
+  {
+    "mode": "negative",
+    "prompt": "Fix a typo in an implementation variable name.",
+    "expect": [
+      "no skill activation"
+    ]
+  },
+  {
+    "mode": "negative",
+    "prompt": "Schedule a project meeting.",
+    "expect": [
+      "no skill activation"
+    ]
+  },
+  {
+    "mode": "validate",
+    "prompt": "A newer unapproved README weakens an approved encryption invariant.",
+    "expect": [
+      "retain approved authority",
+      "flag candidate contradiction",
+      "no auto-edit"
+    ]
+  }
+]

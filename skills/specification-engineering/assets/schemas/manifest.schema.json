@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SpecCanon manifest",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "speceng.manifest/v1"
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "intent",
+              "requirement",
+              "contract",
+              "architecture",
+              "decision",
+              "evidence",
+              "execution",
+              "knowledge",
+              "model",
+              "policy"
+            ]
+          },
+          "authority": {
+            "enum": [
+              "normative",
+              "derived",
+              "informative",
+              "historical"
+            ]
+          },
+          "status": {
+            "enum": [
+              "approved",
+              "proposed",
+              "inferred",
+              "assumption",
+              "unresolved",
+              "observation",
+              "retired"
+            ]
+          },
+          "owner_key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "relation": {
+                  "enum": [
+                    "requires",
+                    "refines",
+                    "implements",
+                    "verifies",
+                    "applies_to",
+                    "constrains",
+                    "depends_on",
+                    "supersedes",
+                    "generated_from",
+                    "conflicts_with",
+                    "candidate_duplicate_of",
+                    "observes"
+                  ]
+                },
+                "target": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                }
+              },
+              "required": [
+                "relation",
+                "target"
+              ]
+            }
+          },
+          "supersedes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+            }
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provenance": {
+            "type": "object"
+          },
+          "pointer": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "path",
+          "kind",
+          "authority",
+          "status"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "authority": {
+                  "const": "normative"
+                },
+                "status": {
+                  "const": "approved"
+                }
+              },
+              "required": [
+                "authority",
+                "status"
+              ]
+            },
+            "then": {
+              "required": [
+                "owner_key"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifacts"
+  ],
+  "additionalProperties": true
+}
